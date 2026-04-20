@@ -620,8 +620,10 @@ class MainWindowController: PlayerWindowController {
     }
     // hide other views
     osdVisualEffectView.isHidden = true
-    osdVisualEffectView.roundCorners(withRadius: 10)
-    additionalInfoView.roundCorners(withRadius: 10)
+    osdVisualEffectView.roundCorners(withRadius: 20)
+    osdVisualEffectView.material = .hudWindow
+    osdVisualEffectView.blendingMode = .withinWindow
+    additionalInfoView.roundCorners(withRadius: 20)
     leftArrowLabel.isHidden = true
     rightArrowLabel.isHidden = true
     timePreviewWhenSeek.isHidden = true
